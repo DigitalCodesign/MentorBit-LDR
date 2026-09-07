@@ -17,9 +17,9 @@
 
 
   Autor: Digital Codesign
-  Version: 1.0.0
+  Version: 1.0.1
   Fecha de creación: Septiembre de 2024
-  Fecha de version: Septiembre de 2024
+  Fecha de version: Agosto de 2026
   Repositorio: https://github.com/DigitalCodesign/MentorBit-LDR
   Descripcion:
     Esta libreria esta especificamente diseñada para ser utilizada junto con
@@ -37,7 +37,7 @@
     Constructor, se debe indicar el pin analogico y digital a los que se esta conectando
     el modulo de LDR
 */
-MentorBitLDR::MentorBitLDR(uint8_t analog_pin_ldr = 0, uint8_t digital_pin_ldr = 0) {
+MentorBitLDR::MentorBitLDR(uint8_t analog_pin_ldr, uint8_t digital_pin_ldr) {
     _port.gpios[0] = analog_pin_ldr;
     _port.gpios[1] = digital_pin_ldr;
 }
